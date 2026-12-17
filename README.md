@@ -49,7 +49,7 @@ on-premises environments.
 | Monorepo Engineering | Nx |
 | Database & Cache | PostgreSQL, Redis, Prisma ORM |
 | Database Availability | Patroni, etcd, repmgr |
-| Object Storage | MinIO |
+| Object Storage | MinIO | S3
 | Networking | Cisco Catalyst, Cisco Nexus, VLAN, TCP/IP |
 | Network Security | Palo Alto Networks, Cloudflare, F5 BIG-IP |
 | Reverse Proxy | NGINX, OpenResty, HAProxy |
