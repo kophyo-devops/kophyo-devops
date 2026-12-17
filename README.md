@@ -79,7 +79,7 @@ on-premises environments.
 
 ## Connect
 
-- Website: [phyomaungmaung.site](https://phyomaungmaung.site)
+- Website: [eastwindmyanmar.com.mm](https://www.eastwindmyanmar.com.mm/)
 - Location: Myanmar
 
 ---
