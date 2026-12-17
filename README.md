@@ -86,7 +86,7 @@ Cisco Catalyst · Cisco Nexus · Palo Alto Networks · F5 BIG-IP · OpenResty ·
 
 ### Automation & integration
 
-<img src="./assets/icons/bash.svg" alt="Bash logo" width="30" height="30" valign="middle" />&nbsp;Bash &nbsp;&nbsp; <img src="./assets/icons/powershell.svg" alt="PowerShell logo" width="30" height="30" valign="middle" />&nbsp;PowerShell &nbsp;&nbsp; <img src="./assets/icons/n8n.svg" alt="n8n logo" width="30" height="30" valign="middle" />&nbsp;n8n
+<img src="./assets/icons/ansible.svg" alt="Ansible logo" width="30" height="30" valign="middle" />&nbsp;Ansible &nbsp;&nbsp; <img src="./assets/icons/bash.svg" alt="Bash logo" width="30" height="30" valign="middle" />&nbsp;Bash &nbsp;&nbsp; <img src="./assets/icons/powershell.svg" alt="PowerShell logo" width="30" height="30" valign="middle" />&nbsp;PowerShell &nbsp;&nbsp; <img src="./assets/icons/n8n.svg" alt="n8n logo" width="30" height="30" valign="middle" />&nbsp;n8n
 
 Webhooks
 

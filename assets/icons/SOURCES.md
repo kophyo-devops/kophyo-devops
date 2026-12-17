@@ -44,3 +44,4 @@ Icons are sourced from the upstream projects below at the listed revisions. A ne
 - [Bash](https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/bash/bash-original.svg) — `bash.svg`
 - [PowerShell](https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/powershell/powershell-original.svg) — `powershell.svg`
 - [n8n](https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/n8n/n8n-original.svg) — `n8n.svg`
+- [Ansible](https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/ansible/ansible-original.svg) — `ansible.svg`
