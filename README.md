@@ -1,87 +1,74 @@
-
 # Phyo Maung Maung
 
-**Technical Lead | Systems & Application Architecture**
+**Technical Lead | DevOps & Systems Architecture**
 
-Enterprise Infrastructure · DevOps · DevSecOps · Platform Engineering
+Application Architecture · Enterprise Infrastructure · Platform Engineering · DevSecOps
 
----
+Based in Myanmar | [Company website](https://www.eastwindmyanmar.com.mm/)
 
-## Professional Overview
+## About
 
-I work across systems architecture, application engineering,
-enterprise infrastructure, DevOps, and cybersecurity.
+I work at the intersection of infrastructure, software engineering, and security. My focus is on designing and operating maintainable, secure, and reliable systems, from application delivery to enterprise data center infrastructure.
 
-My focus is on designing, implementing, securing, and operating
-scalable and reliable technology platforms across cloud and
-on-premises environments.
+I value clear architecture decisions, repeatable deployments, practical security controls, and documentation that helps engineering teams operate systems with confidence.
 
-## Core Competencies
+## Engineering focus
 
-- Technical Leadership & Architecture Design
-- Systems & Application Architecture
-- Enterprise Infrastructure Engineering
-- Cloud & On-Premises Infrastructure
-- DevOps & DevSecOps Engineering
-- Platform Engineering & Automation
-- Network & Security Engineering
-- High Availability & Disaster Recovery
-- Monitoring & Observability
-- Technical Documentation & Engineering Standards
+| Discipline | Focus areas |
+| :--- | :--- |
+| Technical leadership | Technical direction, architecture decisions, engineering standards and documentation |
+| Systems architecture | Enterprise integration, network segmentation, virtualization, availability and recovery |
+| Application architecture | Modular applications, API design, service integration and data platforms |
+| DevOps & platform engineering | CI/CD, deployment automation, containers and operational runbooks |
+| DevSecOps | Secrets management, vulnerability management, security monitoring and secure delivery |
+| Reliability engineering | Observability, replication, failover, incident readiness and recovery planning |
 
-## Technical Stack
+## Selected public work
+
+These repositories contain engineering references, operational documentation and application development projects.
+
+| Repository | Engineering focus |
+| :--- | :--- |
+| [Docker Installation & Operations](https://github.com/kophyo-devops/docker) | Repeatable installation, verification and operational practices |
+| [NGINX](https://github.com/kophyo-devops/nginx) | Reverse proxy, load balancing and web server configuration |
+| [OpenBao](https://github.com/kophyo-devops/OpenBao) | Secrets management, installation and operational guidance |
+| [TLS Certificate Guide](https://github.com/kophyo-devops/cert-self-sign) | Certificate generation, validation and client trust |
+| [News Media Backend](https://github.com/kophyo-devops/news_backend) | Express API, MongoDB integration and API documentation |
+| [News Media Frontend](https://github.com/kophyo-devops/news_frontend) | React application, routing and frontend tooling |
+
+## Technical stack
+
+The following is my technical toolkit and areas of ongoing development. Individual projects illustrate specific capabilities; familiarity with a technology does not imply production-level expertise or certification.
 
 | Domain | Technologies |
 | :--- | :--- |
-| Cloud Computing | Amazon Web Services (AWS) |
-| Virtualization | VMware vSphere 8, ESXi, vCenter Server |
-| Operating Systems | Ubuntu, Oracle Linux, Debian, Windows Server |
-| Source Control | Git, GitHub, GitLab, Gitea |
-| CI/CD | Jenkins, GitHub Actions, GitLab CI/CD |
-| Containers | Docker, Docker Compose, Kubernetes |
-| Monitoring | Zabbix, Grafana, Prometheus |
-| Logging & Analytics | Elasticsearch, Kibana |
-| Security Operations | Elastic Security, Wazuh, Zeek, Suricata, MaxPatrol SIEM |
-| Vulnerability Management | DefectDojo |
-| Secrets Management | OpenBao, PKI, SSL/TLS |
-| Frontend Engineering | React.js, Next.js, TypeScript, JavaScript, Tailwind CSS |
-| Backend Engineering | Node.js, Express.js, REST APIs |
-| Monorepo Engineering | Nx |
-| Database & Cache | PostgreSQL, Redis, Prisma ORM |
-| Database Availability | Patroni, etcd, repmgr |
-| Object Storage | MinIO | S3
-| Networking | Cisco Catalyst, Cisco Nexus, VLAN, TCP/IP |
-| Network Security | Palo Alto Networks, Cloudflare, F5 BIG-IP |
-| Reverse Proxy | NGINX, OpenResty, HAProxy |
-| Enterprise Hardware | Dell PowerEdge, Dell Unity Storage, SAN |
-| Automation | Bash, PowerShell, n8n |
-| Identity & Directory | Active Directory, DNS, LDAP |
+| Cloud & on-premises | AWS; VMware vSphere 8, ESXi, vCenter Server |
+| Operating systems & identity | Ubuntu, Oracle Linux, Debian, Windows Server, Active Directory, DNS, LDAP |
+| Source control & CI/CD | Git, GitHub, GitHub Actions, GitLab, GitLab CI/CD, Gitea, Jenkins |
+| Containers & orchestration | Docker, Docker Compose, Kubernetes |
+| Observability | Zabbix, Grafana, Prometheus, Elasticsearch, Kibana |
+| Security operations | Elastic Security, Wazuh, Zeek, Suricata, MaxPatrol SIEM |
+| Vulnerability & secrets management | DefectDojo, OpenBao, PKI, SSL/TLS |
+| Application engineering | React.js, Next.js, Node.js, Express.js, TypeScript, JavaScript, Tailwind CSS, Nx, REST APIs |
+| Data platforms | PostgreSQL, MongoDB, Redis, Prisma ORM, Patroni, etcd, repmgr |
+| Object storage | MinIO, Amazon S3 |
+| Networking & edge security | Cisco Catalyst, Cisco Nexus, Palo Alto Networks, F5 BIG-IP, Cloudflare, VLANs, TCP/IP |
+| Proxy & traffic management | NGINX, OpenResty, HAProxy |
+| Enterprise compute & storage | Dell PowerEdge, Dell Unity Storage, SAN |
+| Automation & integration | Bash, PowerShell, n8n, webhooks |
 
-## Architecture & Engineering Focus
+## Engineering practices
 
-- Enterprise Systems Integration
-- Distributed Systems & Microservices
-- Cloud-Native & Hybrid Infrastructure
-- Secure Software Delivery
-- Infrastructure Automation
-- Database Replication & Failover
-- Application Security & Threat Detection
-- Operational Reliability & Resilience
+- Design for security, availability, maintainability and operational ownership.
+- Prefer reproducible configuration, version control and documented change procedures.
+- Validate deployments with health checks, monitoring and recovery tests.
+- Document architecture decisions, dependencies, trade-offs and operational constraints.
+- Use sanitized examples in public repositories; keep production credentials and confidential configurations private.
 
-## Engineering Principles
+## Professional contact
 
-- Security by Design
-- Automation First
-- Reliability & Resilience
-- Scalability & Maintainability
-- Documentation as Code
-- Operational Excellence
-
-## Connect
-
-- Website: [eastwindmyanmar.com.mm](https://www.eastwindmyanmar.com.mm/)
+- GitHub: [@kophyo-devops](https://github.com/kophyo-devops)
+- Company website: [East Wind Myanmar](https://www.eastwindmyanmar.com.mm/)
 - Location: Myanmar
 
----
-
-**Architecture. Engineering. Security. Reliability.**
+Open to professional discussions on systems architecture, infrastructure, DevOps and secure application delivery.
