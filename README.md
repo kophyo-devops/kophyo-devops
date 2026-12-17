@@ -34,24 +34,63 @@ Configuration references and operational notes from my infrastructure and DevOps
 
 ## Technical stack
 
-The following is my technical toolkit and areas of ongoing development. Individual projects illustrate specific capabilities; familiarity with a technology does not imply production-level expertise or certification.
+Technologies I work with or explore through engineering projects and labs.
 
-| Domain | Technologies |
-| :--- | :--- |
-| Cloud & on-premises | AWS; VMware vSphere 8, ESXi, vCenter Server |
-| Operating systems & identity | Ubuntu, Oracle Linux, Debian, Windows Server, Active Directory, DNS, LDAP |
-| Source control & CI/CD | Git, GitHub, GitHub Actions, GitLab, GitLab CI/CD, Gitea, Jenkins |
-| Containers & orchestration | Docker, Docker Compose, Kubernetes |
-| Observability | Zabbix, Grafana, Prometheus, Elasticsearch, Kibana |
-| Security operations | Elastic Security, Wazuh, Zeek, Suricata, MaxPatrol SIEM |
-| Vulnerability & secrets management | DefectDojo, OpenBao, PKI, SSL/TLS |
-| Application engineering | React.js, Next.js, Node.js, Express.js, TypeScript, JavaScript, Tailwind CSS, Nx, REST APIs |
-| Data platforms | PostgreSQL, MongoDB, Redis, Prisma ORM, Patroni, etcd, repmgr |
-| Object storage | MinIO, Amazon S3 |
-| Networking & edge security | Cisco Catalyst, Cisco Nexus, Palo Alto Networks, F5 BIG-IP, Cloudflare, VLANs, TCP/IP |
-| Proxy & traffic management | NGINX, OpenResty, HAProxy |
-| Enterprise compute & storage | Dell PowerEdge, Dell Unity Storage, SAN |
-| Automation & integration | Bash, PowerShell, n8n, webhooks |
+### Cloud & virtualization
+
+<img src="./assets/icons/amazonwebservices.svg" alt="AWS logo" width="30" height="30" valign="middle" />&nbsp;AWS &nbsp;&nbsp; <img src="./assets/icons/vmware.svg" alt="VMware vSphere 8 logo" width="30" height="30" valign="middle" />&nbsp;VMware vSphere 8
+
+ESXi · vCenter Server · Amazon S3
+
+### Operating systems & identity
+
+<img src="./assets/icons/ubuntu.svg" alt="Ubuntu logo" width="30" height="30" valign="middle" />&nbsp;Ubuntu &nbsp;&nbsp; <img src="./assets/icons/debian.svg" alt="Debian logo" width="30" height="30" valign="middle" />&nbsp;Debian &nbsp;&nbsp; <img src="./assets/icons/windows11.svg" alt="Windows Server logo" width="30" height="30" valign="middle" />&nbsp;Windows Server
+
+Oracle Linux · Active Directory · DNS · LDAP
+
+### DevOps & CI/CD
+
+<img src="./assets/icons/git.svg" alt="Git logo" width="30" height="30" valign="middle" />&nbsp;Git &nbsp;&nbsp; <img src="./assets/icons/github.svg" alt="GitHub logo" width="30" height="30" valign="middle" />&nbsp;GitHub &nbsp;&nbsp; <img src="./assets/icons/githubactions.svg" alt="GitHub Actions logo" width="30" height="30" valign="middle" />&nbsp;GitHub Actions &nbsp;&nbsp; <img src="./assets/icons/gitlab.svg" alt="GitLab logo" width="30" height="30" valign="middle" />&nbsp;GitLab &nbsp;&nbsp; <img src="./assets/icons/gitea.svg" alt="Gitea logo" width="30" height="30" valign="middle" />&nbsp;Gitea &nbsp;&nbsp; <img src="./assets/icons/jenkins.svg" alt="Jenkins logo" width="30" height="30" valign="middle" />&nbsp;Jenkins &nbsp;&nbsp; <img src="./assets/icons/docker.svg" alt="Docker logo" width="30" height="30" valign="middle" />&nbsp;Docker &nbsp;&nbsp; <img src="./assets/icons/kubernetes.svg" alt="Kubernetes logo" width="30" height="30" valign="middle" />&nbsp;Kubernetes
+
+GitLab CI/CD · Docker Compose
+
+### Monitoring & observability
+
+<img src="./assets/icons/grafana.svg" alt="Grafana logo" width="30" height="30" valign="middle" />&nbsp;Grafana &nbsp;&nbsp; <img src="./assets/icons/prometheus.svg" alt="Prometheus logo" width="30" height="30" valign="middle" />&nbsp;Prometheus &nbsp;&nbsp; <img src="./assets/icons/elasticsearch.svg" alt="Elasticsearch logo" width="30" height="30" valign="middle" />&nbsp;Elasticsearch &nbsp;&nbsp; <img src="./assets/icons/kibana.svg" alt="Kibana logo" width="30" height="30" valign="middle" />&nbsp;Kibana
+
+Zabbix
+
+### Cybersecurity & DevSecOps
+
+<img src="./assets/icons/elastic.svg" alt="Elastic Security logo" width="30" height="30" valign="middle" />&nbsp;Elastic Security &nbsp;&nbsp; <img src="./assets/icons/openbao.svg" alt="OpenBao logo" width="30" height="30" valign="middle" />&nbsp;OpenBao
+
+Wazuh · Zeek · Suricata · DefectDojo · MaxPatrol SIEM · PKI · SSL/TLS
+
+### Application engineering
+
+<img src="./assets/icons/react.svg" alt="React.js logo" width="30" height="30" valign="middle" />&nbsp;React.js &nbsp;&nbsp; <img src="./assets/icons/nextjs.svg" alt="Next.js logo" width="30" height="30" valign="middle" />&nbsp;Next.js &nbsp;&nbsp; <img src="./assets/icons/nodejs.svg" alt="Node.js logo" width="30" height="30" valign="middle" />&nbsp;Node.js &nbsp;&nbsp; <img src="./assets/icons/express.svg" alt="Express.js logo" width="30" height="30" valign="middle" />&nbsp;Express.js &nbsp;&nbsp; <img src="./assets/icons/typescript.svg" alt="TypeScript logo" width="30" height="30" valign="middle" />&nbsp;TypeScript &nbsp;&nbsp; <img src="./assets/icons/javascript.svg" alt="JavaScript logo" width="30" height="30" valign="middle" />&nbsp;JavaScript &nbsp;&nbsp; <img src="./assets/icons/tailwindcss.svg" alt="Tailwind CSS logo" width="30" height="30" valign="middle" />&nbsp;Tailwind CSS &nbsp;&nbsp; <img src="./assets/icons/nx.svg" alt="Nx logo" width="30" height="30" valign="middle" />&nbsp;Nx
+
+REST APIs
+
+### Databases & storage
+
+<img src="./assets/icons/postgresql.svg" alt="PostgreSQL logo" width="30" height="30" valign="middle" />&nbsp;PostgreSQL &nbsp;&nbsp; <img src="./assets/icons/mongodb.svg" alt="MongoDB logo" width="30" height="30" valign="middle" />&nbsp;MongoDB &nbsp;&nbsp; <img src="./assets/icons/redis.svg" alt="Redis logo" width="30" height="30" valign="middle" />&nbsp;Redis &nbsp;&nbsp; <img src="./assets/icons/prisma.svg" alt="Prisma ORM logo" width="30" height="30" valign="middle" />&nbsp;Prisma ORM &nbsp;&nbsp; <img src="./assets/icons/minio.svg" alt="MinIO logo" width="30" height="30" valign="middle" />&nbsp;MinIO
+
+Patroni · etcd · repmgr
+
+### Networking & enterprise infrastructure
+
+<img src="./assets/icons/cisco.svg" alt="Cisco logo" width="30" height="30" valign="middle" />&nbsp;Cisco &nbsp;&nbsp; <img src="./assets/icons/cloudflare.svg" alt="Cloudflare logo" width="30" height="30" valign="middle" />&nbsp;Cloudflare &nbsp;&nbsp; <img src="./assets/icons/nginx.svg" alt="NGINX logo" width="30" height="30" valign="middle" />&nbsp;NGINX &nbsp;&nbsp; <img src="./assets/icons/haproxy.svg" alt="HAProxy logo" width="30" height="30" valign="middle" />&nbsp;HAProxy
+
+Cisco Catalyst · Cisco Nexus · Palo Alto Networks · F5 BIG-IP · OpenResty · Dell PowerEdge · Dell Unity Storage · SAN · VLANs · TCP/IP
+
+### Automation & integration
+
+<img src="./assets/icons/bash.svg" alt="Bash logo" width="30" height="30" valign="middle" />&nbsp;Bash &nbsp;&nbsp; <img src="./assets/icons/powershell.svg" alt="PowerShell logo" width="30" height="30" valign="middle" />&nbsp;PowerShell &nbsp;&nbsp; <img src="./assets/icons/n8n.svg" alt="n8n logo" width="30" height="30" valign="middle" />&nbsp;n8n
+
+Webhooks
+
+<sub>Technology marks are used for identification. [Icon sources and licenses](./assets/icons/SOURCES.md).</sub>
 
 ## Engineering practices
 
