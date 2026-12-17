@@ -31,10 +31,6 @@ These repositories contain engineering references, operational documentation and
 | :--- | :--- |
 | [Docker Installation & Operations](https://github.com/kophyo-devops/docker) | Repeatable installation, verification and operational practices |
 | [NGINX](https://github.com/kophyo-devops/nginx) | Reverse proxy, load balancing and web server configuration |
-| [OpenBao](https://github.com/kophyo-devops/OpenBao) | Secrets management, installation and operational guidance |
-| [TLS Certificate Guide](https://github.com/kophyo-devops/cert-self-sign) | Certificate generation, validation and client trust |
-| [News Media Backend](https://github.com/kophyo-devops/news_backend) | Express API, MongoDB integration and API documentation |
-| [News Media Frontend](https://github.com/kophyo-devops/news_frontend) | React application, routing and frontend tooling |
 
 ## Technical stack
 
