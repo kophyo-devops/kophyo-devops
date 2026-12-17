@@ -25,7 +25,7 @@ I value clear architecture decisions, repeatable deployments, practical security
 
 ## Selected public work
 
-These repositories contain engineering references, operational documentation and application development projects.
+Configuration references and operational notes from my infrastructure and DevOps work.
 
 | Repository | Engineering focus |
 | :--- | :--- |
