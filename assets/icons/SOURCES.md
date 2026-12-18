@@ -1,6 +1,6 @@
 # Technology icon sources
 
-Icons are sourced from the upstream projects below at the listed revisions. A neutral tile was added for visibility across GitHub themes. Simple Icons glyphs use a slate fill. Brand marks belong to their respective owners; inclusion does not imply endorsement or certification. Review upstream trademark guidance for use.
+Each link points to the version used in this profile. Icons sit on a light background so the marks stay visible in both GitHub themes. Simple Icons glyphs use a slate fill. All trademarks belong to their respective owners. These marks identify the technologies and do not imply endorsement or certification.
 
 - [Devicon](https://github.com/devicons/devicon/tree/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6) — MIT; see LICENSE-devicon.txt.
 - [Simple Icons](https://github.com/simple-icons/simple-icons/tree/e435c5fbddb13e490f4746281cda378a3c9e7001) — CC0; see LICENSE-simple-icons.md.
@@ -45,3 +45,30 @@ Icons are sourced from the upstream projects below at the listed revisions. A ne
 - [PowerShell](https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/powershell/powershell-original.svg) — `powershell.svg`
 - [n8n](https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/n8n/n8n-original.svg) — `n8n.svg`
 - [Ansible](https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/ansible/ansible-original.svg) — `ansible.svg`
+
+## Additional icons
+
+| Technology | Local file | Source |
+| :--- | :--- | :--- |
+| Amazon S3 | `amazons3.svg` | [gilbarbara/logos](https://github.com/gilbarbara/logos/blob/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/aws-s3.svg) |
+| ESXi | `vmware-esxi.svg` | [homarr-labs/dashboard-icons](https://github.com/homarr-labs/dashboard-icons/blob/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/vmware-esxi.svg) |
+| vCenter Server | `vcenter.svg` | [homarr-labs/dashboard-icons](https://github.com/homarr-labs/dashboard-icons/blob/a3b1928ca23eb004d33577c7473474aeb0d58bef/png/vmware-vcenter.png) |
+| Oracle Linux | `oracle.svg` | [homarr-labs/dashboard-icons](https://github.com/homarr-labs/dashboard-icons/blob/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/oracle.svg) |
+| Docker Compose | `dockercompose.svg` | [docker/compose](https://github.com/docker/compose/blob/7edcb62705f7bb2e9fdce19bcf7d344309ea7ef5/logo.png) |
+| Palo Alto Networks | `paloaltonetworks.svg` | [simple-icons/simple-icons](https://github.com/simple-icons/simple-icons/blob/e435c5fbddb13e490f4746281cda378a3c9e7001/icons/paloaltonetworks.svg) |
+| F5 BIG-IP | `f5.svg` | [simple-icons/simple-icons](https://github.com/simple-icons/simple-icons/blob/e435c5fbddb13e490f4746281cda378a3c9e7001/icons/f5.svg) |
+| Dell | `dell.svg` | [simple-icons/simple-icons](https://github.com/simple-icons/simple-icons/blob/e435c5fbddb13e490f4746281cda378a3c9e7001/icons/dell.svg) |
+| OpenResty | `openresty.svg` | [openresty/openresty.org](https://github.com/openresty/openresty.org/blob/bf9c1f3ef3940d99b04b50b34db58bb12390042c/v2/images/favicon.ico) |
+| Zabbix | `zabbix.svg` | [homarr-labs/dashboard-icons](https://github.com/homarr-labs/dashboard-icons/blob/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/zabbix.svg) |
+| Wazuh | `wazuh.svg` | [homarr-labs/dashboard-icons](https://github.com/homarr-labs/dashboard-icons/blob/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/wazuh.svg) |
+| Suricata | `suricata.svg` | [elastic/integrations](https://github.com/elastic/integrations/blob/9f92befabb6de51532039c4c51323d73e3ae934a/packages/suricata/img/suricata.svg) |
+| Zeek | `zeek.svg` | [zeek/zeek-docs](https://github.com/zeek/zeek-docs/blob/a30a11fb6da620d61a8722d57a7f4ae8a73566f8/images/zeek-logo.png) |
+| DefectDojo | `defectdojo.svg` | [DefectDojo/django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo/blob/279118d3e4b5eb865a790cc7790690c22762c3f4/docs/assets/favicon.svg) |
+| MaxPatrol SIEM | `positivetechnologies.svg` | [funcid/take-moex-logos](https://github.com/funcid/take-moex-logos/blob/4c1086ed5ee4e57ce8eb0b9f64e72f2e3c8f2e40/images/POSI.png) |
+| etcd | `etcd.svg` | [simple-icons/simple-icons](https://github.com/simple-icons/simple-icons/blob/e435c5fbddb13e490f4746281cda378a3c9e7001/icons/etcd.svg) |
+| Patroni | `patroni.svg` | [patroni/patroni](https://github.com/patroni/patroni/blob/b6d00ee4d6740bdb89f6dfd96b0d70a5268b6cab/docs/_static/patroni-logo.svg) |
+| Python | `python.svg` | [devicons/devicon](https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/python/python-original.svg) |
+
+Microsoft Windows identifies Windows Server and Active Directory. The Oracle, Dell, F5, VMware and Positive Technologies marks identify products from those vendors. The Suricata mark uses the PNG embedded in the upstream SVG. The other raster marks are embedded in the same SVG frame as the vector icons.
+
+Devicon and Simple Icons use the licenses linked above. The [AWS S3 icon collection](https://github.com/gilbarbara/logos/blob/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/LICENSE.txt) is distributed under CC0. See the [additional notices](./NOTICES.txt) for Dashboard Icons, Docker Compose, DefectDojo, Patroni, Zeek and Elastic integrations. The [Zeek Project](https://zeek.org/marks-and-logos/) provides guidance on the use of its marks.

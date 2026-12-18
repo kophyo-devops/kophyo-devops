@@ -33,63 +33,21 @@ Configuration references and operational notes from my infrastructure and DevOps
 
 ## Technical stack
 
-Technologies I work with or explore through engineering projects and labs.
+I use these tools and platforms in engineering projects and labs.
 
-### Cloud & virtualization
+| Domain | Technologies |
+| :--- | :--- |
+| **Cloud & virtualization** | <img src="./assets/icons/amazonwebservices.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;AWS&ensp; <img src="./assets/icons/amazons3.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Amazon&nbsp;S3&ensp; <img src="./assets/icons/vmware.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;VMware vSphere&nbsp;8&ensp; <img src="./assets/icons/vmware-esxi.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;ESXi&ensp; <img src="./assets/icons/vcenter.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;vCenter&nbsp;Server |
+| **Operating systems & identity** | <img src="./assets/icons/ubuntu.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Ubuntu&ensp; <img src="./assets/icons/debian.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Debian&ensp; <img src="./assets/icons/oracle.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Oracle&nbsp;Linux<br><img src="./assets/icons/windows11.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Windows&nbsp;Server&ensp; <img src="./assets/icons/windows11.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Active&nbsp;Directory&ensp; <sub>DNS · LDAP</sub> |
+| **DevOps & CI/CD** | <img src="./assets/icons/git.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Git&ensp; <img src="./assets/icons/github.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;GitHub&ensp; <img src="./assets/icons/gitlab.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;GitLab&ensp; <img src="./assets/icons/gitea.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Gitea&ensp; <img src="./assets/icons/jenkins.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Jenkins&ensp; <img src="./assets/icons/githubactions.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;GitHub&nbsp;Actions<br><img src="./assets/icons/gitlab.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;GitLab&nbsp;CI/CD&ensp; <img src="./assets/icons/docker.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Docker&ensp; <img src="./assets/icons/dockercompose.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Docker&nbsp;Compose&ensp; <img src="./assets/icons/kubernetes.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Kubernetes |
+| **Infrastructure & networking** | <img src="./assets/icons/cisco.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Cisco&nbsp;Catalyst&ensp; <img src="./assets/icons/cisco.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Cisco&nbsp;Nexus&ensp; <img src="./assets/icons/paloaltonetworks.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Palo&nbsp;Alto Networks&ensp; <img src="./assets/icons/f5.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;F5&nbsp;BIG-IP<br><img src="./assets/icons/cloudflare.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Cloudflare&ensp; <img src="./assets/icons/nginx.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;NGINX&ensp; <img src="./assets/icons/haproxy.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;HAProxy&ensp; <img src="./assets/icons/openresty.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;OpenResty<br><img src="./assets/icons/dell.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Dell&nbsp;PowerEdge&ensp; <img src="./assets/icons/dell.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Dell&nbsp;Unity Storage&ensp; <sub>SAN · VLANs · TCP/IP</sub> |
+| **Observability** | <img src="./assets/icons/prometheus.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Prometheus&ensp; <img src="./assets/icons/grafana.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Grafana&ensp; <img src="./assets/icons/zabbix.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Zabbix&ensp; <img src="./assets/icons/elasticsearch.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Elasticsearch&ensp; <img src="./assets/icons/kibana.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Kibana |
+| **DevSecOps** | <img src="./assets/icons/wazuh.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Wazuh&ensp; <img src="./assets/icons/elastic.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Elastic&nbsp;Security&ensp; <img src="./assets/icons/positivetechnologies.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;MaxPatrol&nbsp;SIEM&ensp; <img src="./assets/icons/defectdojo.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;DefectDojo<br><img src="./assets/icons/suricata.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Suricata&ensp; <img src="./assets/icons/zeek.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Zeek&ensp; <img src="./assets/icons/openbao.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;OpenBao&ensp; <sub>PKI · SSL/TLS</sub> |
+| **Application engineering** | <img src="./assets/icons/react.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;React.js&ensp; <img src="./assets/icons/nextjs.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Next.js&ensp; <img src="./assets/icons/nodejs.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Node.js&ensp; <img src="./assets/icons/express.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Express.js&ensp; <img src="./assets/icons/nx.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Nx<br><img src="./assets/icons/typescript.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;TypeScript&ensp; <img src="./assets/icons/javascript.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;JavaScript&ensp; <img src="./assets/icons/tailwindcss.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Tailwind&nbsp;CSS&ensp; <sub>REST APIs</sub> |
+| **Data & storage** | <img src="./assets/icons/postgresql.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;PostgreSQL (repmgr)&ensp; <img src="./assets/icons/patroni.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Patroni&ensp; <img src="./assets/icons/etcd.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;etcd<br><img src="./assets/icons/mongodb.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;MongoDB&ensp; <img src="./assets/icons/redis.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Redis&ensp; <img src="./assets/icons/prisma.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Prisma&nbsp;ORM&ensp; <img src="./assets/icons/minio.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;MinIO |
+| **Automation** | <img src="./assets/icons/ansible.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Ansible&ensp; <img src="./assets/icons/python.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Python&ensp; <img src="./assets/icons/bash.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Bash&ensp; <img src="./assets/icons/powershell.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;PowerShell&ensp; <img src="./assets/icons/n8n.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;n8n&ensp; <sub>Webhooks</sub> |
 
-<img src="./assets/icons/amazonwebservices.svg" alt="AWS logo" width="30" height="30" valign="middle" />&nbsp;AWS &nbsp;&nbsp; <img src="./assets/icons/vmware.svg" alt="VMware vSphere 8 logo" width="30" height="30" valign="middle" />&nbsp;VMware vSphere 8
-
-ESXi · vCenter Server · Amazon S3
-
-### Operating systems & identity
-
-<img src="./assets/icons/ubuntu.svg" alt="Ubuntu logo" width="30" height="30" valign="middle" />&nbsp;Ubuntu &nbsp;&nbsp; <img src="./assets/icons/debian.svg" alt="Debian logo" width="30" height="30" valign="middle" />&nbsp;Debian &nbsp;&nbsp; <img src="./assets/icons/windows11.svg" alt="Windows Server logo" width="30" height="30" valign="middle" />&nbsp;Windows Server
-
-Oracle Linux · Active Directory · DNS · LDAP
-
-### DevOps & CI/CD
-
-<img src="./assets/icons/git.svg" alt="Git logo" width="30" height="30" valign="middle" />&nbsp;Git &nbsp;&nbsp; <img src="./assets/icons/github.svg" alt="GitHub logo" width="30" height="30" valign="middle" />&nbsp;GitHub &nbsp;&nbsp; <img src="./assets/icons/githubactions.svg" alt="GitHub Actions logo" width="30" height="30" valign="middle" />&nbsp;GitHub Actions &nbsp;&nbsp; <img src="./assets/icons/gitlab.svg" alt="GitLab logo" width="30" height="30" valign="middle" />&nbsp;GitLab &nbsp;&nbsp; <img src="./assets/icons/gitea.svg" alt="Gitea logo" width="30" height="30" valign="middle" />&nbsp;Gitea &nbsp;&nbsp; <img src="./assets/icons/jenkins.svg" alt="Jenkins logo" width="30" height="30" valign="middle" />&nbsp;Jenkins &nbsp;&nbsp; <img src="./assets/icons/docker.svg" alt="Docker logo" width="30" height="30" valign="middle" />&nbsp;Docker &nbsp;&nbsp; <img src="./assets/icons/kubernetes.svg" alt="Kubernetes logo" width="30" height="30" valign="middle" />&nbsp;Kubernetes
-
-GitLab CI/CD · Docker Compose
-
-### Monitoring & observability
-
-<img src="./assets/icons/grafana.svg" alt="Grafana logo" width="30" height="30" valign="middle" />&nbsp;Grafana &nbsp;&nbsp; <img src="./assets/icons/prometheus.svg" alt="Prometheus logo" width="30" height="30" valign="middle" />&nbsp;Prometheus &nbsp;&nbsp; <img src="./assets/icons/elasticsearch.svg" alt="Elasticsearch logo" width="30" height="30" valign="middle" />&nbsp;Elasticsearch &nbsp;&nbsp; <img src="./assets/icons/kibana.svg" alt="Kibana logo" width="30" height="30" valign="middle" />&nbsp;Kibana
-
-Zabbix
-
-### Cybersecurity & DevSecOps
-
-<img src="./assets/icons/elastic.svg" alt="Elastic Security logo" width="30" height="30" valign="middle" />&nbsp;Elastic Security &nbsp;&nbsp; <img src="./assets/icons/openbao.svg" alt="OpenBao logo" width="30" height="30" valign="middle" />&nbsp;OpenBao
-
-Wazuh · Zeek · Suricata · DefectDojo · MaxPatrol SIEM · PKI · SSL/TLS
-
-### Application engineering
-
-<img src="./assets/icons/react.svg" alt="React.js logo" width="30" height="30" valign="middle" />&nbsp;React.js &nbsp;&nbsp; <img src="./assets/icons/nextjs.svg" alt="Next.js logo" width="30" height="30" valign="middle" />&nbsp;Next.js &nbsp;&nbsp; <img src="./assets/icons/nodejs.svg" alt="Node.js logo" width="30" height="30" valign="middle" />&nbsp;Node.js &nbsp;&nbsp; <img src="./assets/icons/express.svg" alt="Express.js logo" width="30" height="30" valign="middle" />&nbsp;Express.js &nbsp;&nbsp; <img src="./assets/icons/typescript.svg" alt="TypeScript logo" width="30" height="30" valign="middle" />&nbsp;TypeScript &nbsp;&nbsp; <img src="./assets/icons/javascript.svg" alt="JavaScript logo" width="30" height="30" valign="middle" />&nbsp;JavaScript &nbsp;&nbsp; <img src="./assets/icons/tailwindcss.svg" alt="Tailwind CSS logo" width="30" height="30" valign="middle" />&nbsp;Tailwind CSS &nbsp;&nbsp; <img src="./assets/icons/nx.svg" alt="Nx logo" width="30" height="30" valign="middle" />&nbsp;Nx
-
-REST APIs
-
-### Databases & storage
-
-<img src="./assets/icons/postgresql.svg" alt="PostgreSQL logo" width="30" height="30" valign="middle" />&nbsp;PostgreSQL &nbsp;&nbsp; <img src="./assets/icons/mongodb.svg" alt="MongoDB logo" width="30" height="30" valign="middle" />&nbsp;MongoDB &nbsp;&nbsp; <img src="./assets/icons/redis.svg" alt="Redis logo" width="30" height="30" valign="middle" />&nbsp;Redis &nbsp;&nbsp; <img src="./assets/icons/prisma.svg" alt="Prisma ORM logo" width="30" height="30" valign="middle" />&nbsp;Prisma ORM &nbsp;&nbsp; <img src="./assets/icons/minio.svg" alt="MinIO logo" width="30" height="30" valign="middle" />&nbsp;MinIO
-
-Patroni · etcd · repmgr
-
-### Networking & enterprise infrastructure
-
-<img src="./assets/icons/cisco.svg" alt="Cisco logo" width="30" height="30" valign="middle" />&nbsp;Cisco &nbsp;&nbsp; <img src="./assets/icons/cloudflare.svg" alt="Cloudflare logo" width="30" height="30" valign="middle" />&nbsp;Cloudflare &nbsp;&nbsp; <img src="./assets/icons/nginx.svg" alt="NGINX logo" width="30" height="30" valign="middle" />&nbsp;NGINX &nbsp;&nbsp; <img src="./assets/icons/haproxy.svg" alt="HAProxy logo" width="30" height="30" valign="middle" />&nbsp;HAProxy
-
-Cisco Catalyst · Cisco Nexus · Palo Alto Networks · F5 BIG-IP · OpenResty · Dell PowerEdge · Dell Unity Storage · SAN · VLANs · TCP/IP
-
-### Automation & integration
-
-<img src="./assets/icons/ansible.svg" alt="Ansible logo" width="30" height="30" valign="middle" />&nbsp;Ansible &nbsp;&nbsp; <img src="./assets/icons/bash.svg" alt="Bash logo" width="30" height="30" valign="middle" />&nbsp;Bash &nbsp;&nbsp; <img src="./assets/icons/powershell.svg" alt="PowerShell logo" width="30" height="30" valign="middle" />&nbsp;PowerShell &nbsp;&nbsp; <img src="./assets/icons/n8n.svg" alt="n8n logo" width="30" height="30" valign="middle" />&nbsp;n8n
-
-Webhooks
-
-<sub>Technology marks are used for identification. [Icon sources and licenses](./assets/icons/SOURCES.md).</sub>
+<sub>[Icon sources and licenses](./assets/icons/SOURCES.md)</sub>
 
 ## Engineering practices
 
