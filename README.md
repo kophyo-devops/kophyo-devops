@@ -23,7 +23,7 @@ I value clear architecture decisions, repeatable deployments, practical security
 | DevSecOps | Secrets management, vulnerability management, security monitoring and secure delivery |
 | Reliability engineering | Observability, replication, failover, incident readiness and recovery planning |
 
-## Selected public work
+## Selected repositories
 
 Configuration references and operational notes from my infrastructure and DevOps work.
 
@@ -31,6 +31,7 @@ Configuration references and operational notes from my infrastructure and DevOps
 | :--- | :--- |
 | [Docker Installation & Operations](https://github.com/kophyo-devops/docker) | Repeatable installation, verification and operational practices |
 | [NGINX](https://github.com/kophyo-devops/nginx) | Reverse proxy, load balancing and web server configuration |
+| [Wiki](https://github.com/kophyo-devops/wiki) (private) | **Systems & runtimes** · [Linux](https://github.com/kophyo-devops/wiki/tree/main/linux) · [Chrony](https://github.com/kophyo-devops/wiki/tree/main/chrony) · [Docker](https://github.com/kophyo-devops/wiki/tree/main/docker) · [Node.js](https://github.com/kophyo-devops/wiki/tree/main/node.js)<br>**Traffic management** · [NGINX](https://github.com/kophyo-devops/wiki/tree/main/nginx) · [HAProxy](https://github.com/kophyo-devops/wiki/tree/main/ha_proxy) · [Keepalived](https://github.com/kophyo-devops/wiki/tree/main/keepalived)<br>**Data & monitoring** · [PostgreSQL](https://github.com/kophyo-devops/wiki/tree/main/postgresql) · [etcd](https://github.com/kophyo-devops/wiki/tree/main/etcd) · [Prometheus](https://github.com/kophyo-devops/wiki/tree/main/prometheus)<br>**Security** · [Self-signed certificates](https://github.com/kophyo-devops/wiki/tree/main/cert-self-sign) · [OpenBao](https://github.com/kophyo-devops/wiki/tree/main/openbao) · [Suricata](https://github.com/kophyo-devops/wiki/tree/main/suricata) |
 
 ## Technical stack
 
