@@ -71,4 +71,29 @@ Each link points to the version used in this profile. Icons sit on a light backg
 
 Microsoft Windows identifies Windows Server and Active Directory. The Oracle, Dell, F5, VMware and Positive Technologies marks identify products from those vendors. The Suricata mark uses the PNG embedded in the upstream SVG. The other raster marks are embedded in the same SVG frame as the vector icons.
 
-Devicon and Simple Icons use the licenses linked above. The [AWS S3 icon collection](https://github.com/gilbarbara/logos/blob/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/LICENSE.txt) is distributed under CC0. See the [additional notices](./NOTICES.txt) for Dashboard Icons, Docker Compose, DefectDojo, Patroni, Zeek and Elastic integrations. The [Zeek Project](https://zeek.org/marks-and-logos/) provides guidance on the use of its marks.
+Devicon and Simple Icons use the licenses linked above. The [Logos collection](https://github.com/gilbarbara/logos/blob/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/LICENSE.txt) is distributed under CC0. See the [additional notices](./NOTICES.txt) for Dashboard Icons, Docker Compose, DefectDojo, Patroni, Zeek and Elastic integrations. The [Zeek Project](https://zeek.org/marks-and-logos/) provides guidance on the use of its marks.
+
+## AWS architecture icons
+
+These service icons use the same [Logos revision](https://github.com/gilbarbara/logos/tree/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183) as the Amazon S3 icon. Each SVG has the same light frame as the rest of the stack. The marks identify services in the AWS architecture study guide.
+
+| Service | Local file | Source |
+| :--- | :--- | :--- |
+| AWS IAM | `aws-iam.svg` | [SVG](https://github.com/gilbarbara/logos/blob/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/aws-iam.svg) |
+| Amazon VPC | `aws-vpc.svg` | [SVG](https://github.com/gilbarbara/logos/blob/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/aws-vpc.svg) |
+| Elastic Load Balancing | `aws-elb.svg` | [SVG](https://github.com/gilbarbara/logos/blob/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/aws-elb.svg) |
+| Amazon Route 53 | `aws-route53.svg` | [SVG](https://github.com/gilbarbara/logos/blob/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/aws-route53.svg) |
+| Amazon CloudFront | `aws-cloudfront.svg` | [SVG](https://github.com/gilbarbara/logos/blob/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/aws-cloudfront.svg) |
+| Amazon EC2 | `aws-ec2.svg` | [SVG](https://github.com/gilbarbara/logos/blob/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/aws-ec2.svg) |
+| AWS Lambda | `aws-lambda.svg` | [SVG](https://github.com/gilbarbara/logos/blob/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/aws-lambda.svg) |
+| Amazon ECS | `aws-ecs.svg` | [SVG](https://github.com/gilbarbara/logos/blob/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/aws-ecs.svg) |
+| Amazon EKS | `aws-eks.svg` | [SVG](https://github.com/gilbarbara/logos/blob/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/aws-eks.svg) |
+| Amazon RDS | `aws-rds.svg` | [SVG](https://github.com/gilbarbara/logos/blob/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/aws-rds.svg) |
+| Amazon DynamoDB | `aws-dynamodb.svg` | [SVG](https://github.com/gilbarbara/logos/blob/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/aws-dynamodb.svg) |
+| Amazon API Gateway | `aws-api-gateway.svg` | [SVG](https://github.com/gilbarbara/logos/blob/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/aws-api-gateway.svg) |
+| Amazon SQS | `aws-sqs.svg` | [SVG](https://github.com/gilbarbara/logos/blob/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/aws-sqs.svg) |
+| Amazon SNS | `aws-sns.svg` | [SVG](https://github.com/gilbarbara/logos/blob/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/aws-sns.svg) |
+| Amazon CloudWatch | `aws-cloudwatch.svg` | [SVG](https://github.com/gilbarbara/logos/blob/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/aws-cloudwatch.svg) |
+| AWS CloudTrail | `aws-cloudtrail.svg` | [SVG](https://github.com/gilbarbara/logos/blob/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/aws-cloudtrail.svg) |
+| AWS CloudFormation | `aws-cloudformation.svg` | [SVG](https://github.com/gilbarbara/logos/blob/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/aws-cloudformation.svg) |
+| AWS WAF | `aws-waf.svg` | [SVG](https://github.com/gilbarbara/logos/blob/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/aws-waf.svg) |
